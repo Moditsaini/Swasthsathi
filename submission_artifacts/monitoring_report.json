@@ -1,0 +1,61 @@
+{
+  "report_title": "SwasthSathi Agent Monitoring & Evaluation Report",
+  "window_start": "2026-12-01T19:17:11.856160Z",
+  "window_end": "2026-12-01T19:17:11.856160Z",
+  "total_runs": 12,
+  "completed_runs": 9,
+  "partial_or_blocked_runs": 3,
+  "task_completion_rate": 0.75,
+  "tool_error_rate": 0.2632,
+  "self_correction_trigger_count": 10,
+  "self_correction_success_rate": 0.6,
+  "confusion_matrix": {
+    "tp": 8,
+    "fp": 1,
+    "tn": 3,
+    "fn": 0
+  },
+  "precision": 0.8889,
+  "recall": 1.0,
+  "f1_score": 0.9412,
+  "accuracy": 0.9167,
+  "p50_latency_ms": 3724.94,
+  "p95_latency_ms": 5649.38,
+  "per_tool_metrics": [
+    {
+      "tool_name": "clinical_calculator",
+      "total_calls": 4,
+      "success_calls": 3,
+      "failed_calls": 1,
+      "success_rate": 0.75,
+      "avg_latency_ms": 0.01
+    },
+    {
+      "tool_name": "clinical_trials_search",
+      "total_calls": 10,
+      "success_calls": 8,
+      "failed_calls": 2,
+      "success_rate": 0.8,
+      "avg_latency_ms": 470.89
+    },
+    {
+      "tool_name": "openfda_drug_lookup",
+      "total_calls": 10,
+      "success_calls": 7,
+      "failed_calls": 3,
+      "success_rate": 0.7,
+      "avg_latency_ms": 1596.48
+    },
+    {
+      "tool_name": "pubmed_search",
+      "total_calls": 14,
+      "success_calls": 10,
+      "failed_calls": 4,
+      "success_rate": 0.7143,
+      "avg_latency_ms": 1465.63
+    }
+  ],
+  "production_readiness_alerts": [
+    "Observed tool error rate (26.32%) reflects injected stress tests."
+  ]
+}
